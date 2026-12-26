@@ -75,6 +75,14 @@ Part C:
    gives descriptives.csv, outliers.csv, hypothesis_tests.csv, correlations_paired.csv, sampling.csv, clt.json, hypothesis_tests.csv,
    confidence_intervals.csv, error_rates.csv which is saved in outputs.
    ```
+2. charts code:
+   ```bash
+   python charts.py
+   python pytest.ini
+   python tests/test_charts.py
+   gives pytest_charts.txt which is saved in outputs.
+   ```
+
 ## Written Responses
 
 ### A-1.
