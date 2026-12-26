@@ -45,9 +45,13 @@ Part B:
    ```bash
    sql queries_first.sql
    python run_queries.py
-   gives sql_agent_performance.csv, sql_monthly_churn_rate.csv and sql_ticke_urgency_by_channnel which is saved in outputs.
+   gives sql_agent_performance.csv, sql_monthly_churn_rate.csv and sql_ticke_urgency_by_channnel.csv which is saved in outputs.
    ```
-
+3. constraint tests:
+   ```bash
+   python constraints.py
+   gives constraint_tests.csv which is saved in outputs.
+   ```
 
 ## Written Responses
 
