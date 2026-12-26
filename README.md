@@ -41,7 +41,7 @@ Part B:
    python build.py
    gives db_counts.csv which is saved in outputs.
    ```
-2. Run queries_first.sql :
+2. Run queries_first.sql and run_queries.py:
    ```bash
    sql queries_first.sql
    python run_queries.py
@@ -52,7 +52,17 @@ Part B:
    python constraints.py
    gives constraint_tests.csv which is saved in outputs.
    ```
-
+4. Run queries.sql :
+   ```bash
+   sql queries.sql
+   python run_queries.py
+   gives all the 9 questions csv outputs which is saved in outputs.
+   ```
+4. copying the q9 results to subscriber_features.csv :
+   ```bash
+   python copy_code.py
+   gives subscriber_features.csv which is saved in outputs.
+   ```
 ## Written Responses
 
 ### A-1.
