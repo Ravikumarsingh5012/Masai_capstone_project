@@ -7,18 +7,25 @@ Run the following commands from the repository root in this exact order:
    ```bash
    python generate_data.py
    ```
-
-2. Ingest tickets from paginated API:
+2. Run the mock_api code:
+   ```bash
+   python mock_api.py
+    ```
+3. Ingest tickets from paginated API:
    ```bash
    python part_a_ingest.py
+   gives the ingest_report.json which is saved in the outputs.
    ```
-
-3. Run auditing, data validation, and clean pipelines:
+4. Run auditing, data validation, and clean pipelines:
    ```bash
    python part_a_clean.py
+   gives the audit_report.csv which is saved in the outputs.
    ```
-
-4. Setup relational database schema and load clean records:
+5. Setup the schema:
+   ```bash
+   python schema_check.py  
+     ```
+6. Setup relational database schema and load clean records:
    ```bash
    python build_db.py
    ```
@@ -32,7 +39,7 @@ Based on `audit_report.csv`,
 the three audit findings that would distort a churn model the most if left alone are:
 1.
  **monthly_charges_not_positive (8 records)**: Negative or zero monthly charges contradict
-  the customer subscription model; if untreated,
+   the customer subscription model; if untreated,
    they would trick the model into associating negative costs with churn or retention.
 2.
     **tenure_out_of_range (6 records)**:
@@ -41,24 +48,20 @@ the three audit findings that would distort a churn model the most if left alone
 3.
      **billing_total_mismatch (90 records)**:
      Inconsistent total billing amounts misrepresent actual cumulative revenue and value.
-      If uncorrected, this noise will distort customer lifetime value (CLV) signals,
-       leading to erroneous churn predictions.
+     If uncorrected, this noise will distort customer lifetime value (CLV) signals,
+     leading to erroneous churn predictions.
 
 ### A-2.
         Imputation Trade-off Analysis
 Based on the `imputation_experiment.csv` results,
-        we used the **plan_median** imputation strategy for missing `monthly_charges_inr`
-4
-         values because it produced the lowest Mean Absolute Error (MAE) of **50.25**,
-          compared to **194.38** for global_mean and **187.15** for global_median.
-5
-           Selecting a wrong choice like global_mean would have cost an extra **144.13 INR per subscriber** (194.38 minus 50.25)
-            in imputation error, while global_median would have cost **136.90 INR per subscriber** extra.
-6
-            However, a rejected strategy like global_mean would be preferred in situations
-             where the specific `plan_id` of a subscriber is entirely missing or invalid,
-7
-              leaving no group category to compute group-level medians.
+4. we used the **plan_median** imputation strategy for missing `monthly_charges_inr`
+   values because it produced the lowest Mean Absolute Error (MAE) of **50.25**,
+   compared to **194.38** for global_mean and **187.15** for global_median.
+5. Selecting a wrong choice like global_mean would have cost an extra **144.13 INR per subscriber** (194.38 minus 50.25)
+   in imputation error, while global_median would have cost **136.90 INR per subscriber** extra.
+6. However, a rejected strategy like global_mean would be preferred in situations
+   where the specific `plan_id` of a subscriber is entirely missing or invalid,
+   leaving no group category to compute group-level medians.
 
 
 ### B-1. Engine Trade-offs and Set Operations
