@@ -94,6 +94,13 @@ Part D:
    gives split_and_baseline.json, leakage_scan.csv, leakage_model_comparison.csv, model_comparison.csv, imbalance_comparison.csv,
    threshold_table.csv, chosen_threshold.json, lr_coefficients.csv, churn_scores.csv, churn_scores_summary.json which is saved in outputs.
    ```
+Part E:
+1. Run part_d_model.py :
+   ```bash
+   python part_d_model.py
+   gives split_and_baseline.json, leakage_scan.csv, leakage_model_comparison.csv, model_comparison.csv, imbalance_comparison.csv,
+   threshold_table.csv, chosen_threshold.json, lr_coefficients.csv, churn_scores.csv, churn_scores_summary.json which is saved in outputs.
+   ```
 ## Written Responses
 
 ### A-1.
