@@ -69,11 +69,11 @@ Part B:
    gives q01_unpaged_rows.txt, sql_pandas_reconciliation.csv and engine_comparison.csv which is saved in outputs.
    ```
 Part C:
-1. Setup relational database schema and load clean records:
+1. run part_c_stats.py:
    ```bash
-   sql schema.sql
-   python build.py
-   gives db_counts.csv which is saved in outputs.
+   python part_c_stats.py
+   gives descriptives.csv, outliers.csv, hypothesis_tests.csv, correlations_paired.csv, sampling.csv, clt.json, hypothesis_tests.csv,
+   confidence_intervals.csv, error_rates.csv which is saved in outputs.
    ```
 ## Written Responses
 
