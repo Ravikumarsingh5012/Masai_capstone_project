@@ -271,18 +271,18 @@ According to the comparisons in `imbalance_comparison.csv`:
   - **Net-Value Optimal Threshold (T = 0.30):** Yields 37 TPs and 33 FPs, resulting in a net financial value of **INR 27,160**.
   - **Financial Delta:** Adopting the F1-optimal threshold instead of the net-value optimal threshold **loses INR 460** on this test set because the cost of contacting 8 extra false positives (INR 4,000) outweighs the marginal gain of saving 3 extra churners (INR 3,540).
 * **Scenario under Doubled Contact Cost (INR 1,000 per contact):**
-  - Under the doubled cost scenario ($NetValue = TP \times 0.35 \times 4800 - (TP + FP) \times 1000$):
-    - **T = 0.10:** $56 \times 1680 - 161 \times 1000$ = **INR -66,920**
-    - **T = 0.20:** $46 \times 1680 - 106 \times 1000$ = **INR -28,720**
-    - **T = 0.25:** $40 \times 1680 - 81 \times 1000$ = **INR -13,800**
-    - **T = 0.30:** $37 \times 1680 - 70 \times 1000$ = **INR -7,840**
-    - **T = 0.35:** $31 \times 1680 - 54 \times 1000$ = **INR -1,920**
-    - **T = 0.40:** $29 \times 1680 - 45 \times 1000$ = **INR 3,720**
-    - **T = 0.45:** $27 \times 1680 - 40 \times 1000$ = **INR 5,360** (OPTIMAL THRESHOLD)
-    - **T = 0.50:** $23 \times 1680 - 33 \times 1000$ = **INR 5,640**
-    - **T = 0.55:** $21 \times 1680 - 29 \times 1000$ = **INR 6,280** (NEW OPTIMAL THRESHOLD)
-    - **T = 0.60:** $20 \times 1680 - 28 \times 1000$ = **INR 5,600**
-    - **T = 0.70:** $16 \times 1680 - 18 \times 1000$ = **INR 8,880** (HIGH-PROFIT RETRENCHMENT ZONE)
+  - Under the doubled cost scenario (NetValue = TP \times 0.35 \times 4800 - (TP + FP) \times 1000):
+    - **T = 0.10:** 56 \times 1680 - 161 \times 1000 = **INR -66,920**
+    - **T = 0.20:** 46 \times 1680 - 106 \times 1000 = **INR -28,720**
+    - **T = 0.25:** 40 \times 1680 - 81 \times 1000 = **INR -13,800**
+    - **T = 0.30:** 37 \times 1680 - 70 \times 1000 = **INR -7,840**
+    - **T = 0.35:** 31 \times 1680 - 54 \times 1000 = **INR -1,920**
+    - **T = 0.40:** 29 \times 1680 - 45 \times 1000 = **INR 3,720**
+    - **T = 0.45:** 27 \times 1680 - 40 \times 1000 = **INR 5,360** (OPTIMAL THRESHOLD)
+    - **T = 0.50:** 23 \times 1680 - 33 \times 1000 = **INR 5,640**
+    - **T = 0.55:** 21 \times 1680 - 29 \times 1000 = **INR 6,280** (NEW OPTIMAL THRESHOLD)
+    - **T = 0.60:** 20 \times 1680 - 28 \times 1000 = **INR 5,600**
+    - **T = 0.70:** 16 \times 1680 - 18 \times 1000 = **INR 8,880** (HIGH-PROFIT RETRENCHMENT ZONE)
   - **Operational Shift:** Doubling the contact cost forces the optimal threshold to jump from **0.30 to 0.55** (or even higher to 0.70 if we restrict to high-density cohorts), shifting our strategy from broad-based outreach to a highly selective, conservative retention campaign.
 
 
