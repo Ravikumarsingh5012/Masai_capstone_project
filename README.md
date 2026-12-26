@@ -2,7 +2,7 @@
 
 ## How to run
 Run the following commands from the repository root in this exact order:
-
+part A:
 1. Generate the synthetic data:
    ```bash
    python generate_data.py
@@ -18,14 +18,24 @@ Run the following commands from the repository root in this exact order:
    ```
 4. Run auditing, data validation, and clean pipelines:
    ```bash
-   python part_a_clean.py
+   python part_a_clean_first.py
    gives the audit_report.csv which is saved in the outputs.
    ```
 5. Setup the schema:
    ```bash
    python schema_check.py  
-     ```
-6. Setup relational database schema and load clean records:
+6. Run data validation, and clean pipelines:
+   ```bash
+   python part_a_clean.py
+   gives the clean subscribers.csv, tickets.csv, monthly_usage.csv files which is saved in the data/clean, 
+   and also rejected_rows.csv and clean_log.json which is saved in outputs. 
+   ```   
+7. Run the imputation_choice code:
+   ```bash
+   python imputation_choice.py
+   gives the imputation_experiment.csv which is saved in outputs.
+   
+7. Setup relational database schema and load clean records:
    ```bash
    python build_db.py
    ```
