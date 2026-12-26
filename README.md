@@ -2,7 +2,7 @@
 
 ## How to run
 Run the following commands from the repository root in this exact order:
-part A:
+Part A:
 1. Generate the synthetic data:
    ```bash
    python generate_data.py
@@ -34,10 +34,18 @@ part A:
    ```bash
    python imputation_choice.py
    gives the imputation_experiment.csv which is saved in outputs.
-   
-7. Setup relational database schema and load clean records:
+Part B: 
+1. Setup relational database schema and load clean records:
    ```bash
-   python build_db.py
+   sql schema.sql
+   python build.py
+   gives db_counts.csv which is saved in outputs.
+   ```
+2. Run queries_first.sql :
+   ```bash
+   sql queries_first.sql
+   python run_queries.py
+   gives sql_agent_performance.csv, sql_monthly_churn_rate.csv and sql_ticke_urgency_by_channnel which is saved in outputs.
    ```
 
 
