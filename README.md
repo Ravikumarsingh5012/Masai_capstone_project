@@ -44,7 +44,7 @@ Part B:
 2. Run queries_first.sql and run_queries.py:
    ```bash
    sql queries_first.sql
-   python run_queries.py
+   python run_queries_first.py
    gives sql_agent_performance.csv, sql_monthly_churn_rate.csv and sql_ticke_urgency_by_channnel.csv which is saved in outputs.
    ```
 3. constraint tests:
