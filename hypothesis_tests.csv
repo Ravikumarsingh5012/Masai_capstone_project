@@ -1,0 +1,6 @@
+metric,value
+t_statistic,-8.0123
+p_value,0.0
+difference_of_means,-5.0852
+ci_95_lower,-6.3297
+ci_95_upper,-3.8406
