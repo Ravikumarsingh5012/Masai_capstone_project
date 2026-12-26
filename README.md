@@ -58,10 +58,15 @@ Part B:
    python run_queries.py
    gives all the 9 questions csv outputs which is saved in outputs.
    ```
-4. copying the q9 results to subscriber_features.csv :
+5. copying the q9 results to subscriber_features.csv :
    ```bash
    python copy_code.py
    gives subscriber_features.csv which is saved in outputs.
+   ```
+6. reconciling the engines :
+   ```bash
+   python part_b_reconcile.py
+   gives q01_unpaged_rows.txt, sql_pandas_reconciliation.csv and engine_comparison.csv which is saved in outputs.
    ```
 ## Written Responses
 
@@ -84,14 +89,14 @@ the three audit findings that would distort a churn model the most if left alone
      leading to erroneous churn predictions.
 
 ### A-2.
-        Imputation Trade-off Analysis
-Based on the `imputation_experiment.csv` results,
-4. we used the **plan_median** imputation strategy for missing `monthly_charges_inr`
+   Imputation Trade-off Analysis
+   Based on the `imputation_experiment.csv` results,
+   we used the **plan_median** imputation strategy for missing `monthly_charges_inr`
    values because it produced the lowest Mean Absolute Error (MAE) of **50.25**,
    compared to **194.38** for global_mean and **187.15** for global_median.
-5. Selecting a wrong choice like global_mean would have cost an extra **144.13 INR per subscriber** (194.38 minus 50.25)
+   Selecting a wrong choice like global_mean would have cost an extra **144.13 INR per subscriber** (194.38 minus 50.25)
    in imputation error, while global_median would have cost **136.90 INR per subscriber** extra.
-6. However, a rejected strategy like global_mean would be preferred in situations
+   However, a rejected strategy like global_mean would be preferred in situations
    where the specific `plan_id` of a subscriber is entirely missing or invalid,
    leaving no group category to compute group-level medians.
 
