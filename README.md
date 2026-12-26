@@ -68,6 +68,13 @@ Part B:
    python part_b_reconcile.py
    gives q01_unpaged_rows.txt, sql_pandas_reconciliation.csv and engine_comparison.csv which is saved in outputs.
    ```
+Part C:
+1. Setup relational database schema and load clean records:
+   ```bash
+   sql schema.sql
+   python build.py
+   gives db_counts.csv which is saved in outputs.
+   ```
 ## Written Responses
 
 ### A-1.
