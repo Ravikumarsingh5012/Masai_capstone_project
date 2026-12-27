@@ -95,13 +95,18 @@ Part D:
    threshold_table.csv, chosen_threshold.json, lr_coefficients.csv, churn_scores.csv, churn_scores_summary.json which is saved in outputs.
    ```
 Part E:
-1. Run part_d_model.py :
+1. Start with contract and mock_llm file - Run contract.py and mock_llm.py :
    ```bash
-   python part_d_model.py
-   gives split_and_baseline.json, leakage_scan.csv, leakage_model_comparison.csv, model_comparison.csv, imbalance_comparison.csv,
-   threshold_table.csv, chosen_threshold.json, lr_coefficients.csv, churn_scores.csv, churn_scores_summary.json which is saved in outputs.
+   python contract.py
+   python mock_llm.py
    ```
-## Written Responses
+2. Run part_e_extract.py :
+   ```bash
+   python part_e_extract.py
+   gives ticket_extractions.json which is saved in data/clean folder and extraction_report.json, extraction_rejected_cases.json,
+   prompt_cleaning.json, extraction_tradeoff.csv, extraction_results.csv and extraction_quality.json which is saved in outputs.
+   ```
+## Written Responses and README answers of PART A to E
 
 ### A-1.
 Audit Findings Impacting Churn Models
