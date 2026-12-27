@@ -1,0 +1,8 @@
+{
+  "total_questions": 40,
+  "correct_answers": 19,
+  "over_refusals": 11,
+  "correct_refusals": 9,
+  "wrong_answers": 1,
+  "hallucinations": 0
+}

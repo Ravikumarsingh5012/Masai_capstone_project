@@ -1,0 +1,9 @@
+{
+  "total_tickets": 3568,
+  "successful_extractions": 3482,
+  "rejected_extractions": 86,
+  "rejected_by_parse_error": 86,
+  "rejected_by_validation_error": 0,
+  "total_api_calls": 4497,
+  "average_calls_per_ticket": 1.2604
+}

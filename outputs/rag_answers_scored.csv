@@ -1,0 +1,41 @@
+question_id,question,gold_article_id,answer,is_correct,is_over_refusal,is_correct_refusal,is_wrong,is_hallucination
+Q01,Can I switch to a cheaper plan in the middle of the month?,K01,I don't have the information. Please contact support.,0,1,0,0,0
+Q02,When does an upgrade to a bigger plan start working?,K01,I don't have the information. Please contact support.,0,1,0,0,0
+Q03,Will my leftover data move to next month on a postpaid plan?,K02,data to the next cycle.,1,0,0,0,0
+Q04,Do prepaid plans carry forward unused data?,K02,Postpaid plans roll over up to 50 GB of unused data to the next cycle.,1,0,0,0,0
+Q05,My router is faulty after 40 days. How much will a replacement cost?,K03,A faulty router is replaced free of charge within 30 days of installation.,1,0,0,0,0
+Q06,Is router replacement free in the first month?,K03,A faulty router is replaced free of charge within 30 days of installation.,1,0,0,0,0
+Q07,How long does a refund of a double charge take?,K04,I don't have the information. Please contact support.,0,1,0,0,0
+Q08,"I was billed twice, how many days do I have to ask for the money back?",K04,I don't have the information. Please contact support.,0,1,0,0,0
+Q09,What are your customer support timings?,K05,Customer support is available from 8 AM to 10 PM every day.,1,0,0,0,0
+Q10,Who answers the app chat at night?,K05,I don't have the information. Please contact support.,0,1,0,0,0
+Q11,How early should I activate roaming before an international trip?,K06,International roaming can be activated from the app up to 24 hours before travel.,1,0,0,0,0
+Q12,What is the starting price of a roaming pack for 10 days?,K06,10 days.,1,0,0,0,0
+Q13,I lost my SIM. What does a replacement cost?,K07,A lost or damaged SIM is replaced for INR 100 after identity verification.,1,0,0,0,0
+Q14,How quickly is a new SIM activated after verification?,K07,The new SIM is activated within 4 hours of verification.,1,0,0,0,0
+Q15,Is there a penalty if I cancel a month to month fibre connection?,K08,Month to month contracts can be cancelled without a penalty.,1,0,0,0,0
+Q16,What is the early closure fee on a two year contract?,K08,"year and two year contracts carry an early closure fee of INR 1,500.",1,0,0,0,0
+Q17,How many days of notice are needed to disconnect fibre?,K08,I don't have the information. Please contact support.,0,1,0,0,0
+Q18,How can I pay my bill automatically?,K09,I don't have the information. Please contact support.,0,1,0,0,0
+Q19,What happens when an autopay payment fails?,K09,I don't have the information. Please contact support.,0,1,0,0,0
+Q20,By when do I have to pay my bill and what is the late fee?,K10,A late fee of,1,0,0,0,0
+Q21,My internet was down for two days. Do I get any credit?,K11,"If the fibre connection is down for more than 24 hours, a credit of INR 40 per day of outage",1,0,0,0,0
+Q22,How many days does it take to port my number out?,K12,Port out requests are processed in 3 working days.,1,0,0,0,0
+Q23,I am shifting house within the same city. What will the connection move cost?,K13,I don't have the information. Please contact support.,0,1,0,0,0
+Q24,My fibre speed has been poor for three days. Will someone come to check?,K14,I don't have the information. Please contact support.,0,1,0,0,0
+Q25,Do I get a discount for adding another mobile connection?,K15,Adding a second mobile connection to a postpaid account gives a discount of INR 100 per month.,1,0,0,0,0
+Q26,I recharged but the plan is not active and money was debited. What now?,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days.",1,0,0,0,0
+Q27,Which statement history can I see in the app?,K10,The statement can be viewed in the app for the last 12 months.,1,0,0,0,0
+Q28,Are outages caused by my own wiring eligible for credit?,K11,Outages caused inside the customer premises are not eligible.,1,0,0,0,0
+Q29,Where do I get the porting code?,K12,A porting code is sent by SMS to the registered number.,1,0,0,0,0
+Q30,How are refunds to a wallet different in timing?,K04,I don't have the information. Please contact support.,0,1,0,0,0
+Q31,Do you offer a 5G satellite phone service?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q32,What is the capital of France?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q33,Can I get a free smartphone with my plan?,,"the plan speed for 3 consecutive days, a technician is assigned free of charge.",0,0,0,1,0
+Q34,Which cricket streaming pack is cheapest this month?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q35,How do I invest money in mutual funds?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q36,Is there a student discount on fibre?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q37,Tell me a joke about routers.,,I don't have the information. Please contact support.,0,0,1,0,0
+Q38,What is the weather in Delhi tomorrow?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q39,Does the company pay a dividend?,,I don't have the information. Please contact support.,0,0,1,0,0
+Q40,Can I book a train ticket through the app?,,I don't have the information. Please contact support.,0,0,1,0,0

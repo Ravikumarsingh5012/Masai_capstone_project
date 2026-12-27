@@ -1,0 +1,10 @@
+channel,urgency,ticket_count,avg_resolution_hours
+app,Medium,688,23.09
+app,Low,434,23.47
+app,High,269,23.88
+call,Medium,648,27.82
+call,Low,396,29.17
+call,High,287,28.88
+store,Medium,429,26.44
+store,Low,248,26.88
+store,High,169,27.43
