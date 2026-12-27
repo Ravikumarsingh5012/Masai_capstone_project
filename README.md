@@ -1,7 +1,7 @@
 # Airtel-Style Customer Care and Retention System
 
 ## How to run
-Run the following commands from the repository root in this exact order:
+Run the following commands and the codes from the repository root in this exact order:
 Part A:
 1. Generate the synthetic data:
    ```bash
@@ -41,7 +41,7 @@ Part B:
    python build.py
    gives db_counts.csv which is saved in outputs.
    ```
-2. Run queries_first.sql and run_queries.py:
+2. Run queries_first.sql and run_queries_first.py to get answer of the 3 queries :
    ```bash
    sql queries_first.sql
    python run_queries_first.py
@@ -52,7 +52,7 @@ Part B:
    python constraints.py
    gives constraint_tests.csv which is saved in outputs.
    ```
-4. Run queries.sql :
+4. Run queries.sql to get answers of the 9 questions :
    ```bash
    sql queries.sql
    python run_queries.py
@@ -75,7 +75,7 @@ Part C:
    gives descriptives.csv, outliers.csv, hypothesis_tests.csv, correlations_paired.csv, sampling.csv, clt.json, hypothesis_tests.csv,
    confidence_intervals.csv, error_rates.csv which is saved in outputs.
    ```
-2. Run charts code:
+2. Run charts code, pytest.ini and test_charts:
    ```bash
    python charts.py
    python pytest.ini
@@ -111,7 +111,30 @@ Sub_part E2:
 1. Run rag.py :
    ```bash
    python rag.py
-   
+  gives rag_eval_artice.csv, rag_eval_window.csv, kb_chunks_article.csv, kb_chunks_window.csv, rag_summary.csv, rag_answers_scored.csv,
+  rag_scoring_summary.json, retrieval_eval.csv, rag_choice.json and prompt_ablation.csv which is saved in outputs.
+   ```
+Sub_part E3:
+1. Run guards.py :
+   ```bash
+   python guards.py
+   gives guard_results.csv and rate_limit_results.csv which is saved in outputs.
+   ```
+Sub_part E4:
+1. set up the app and test_app:
+   ```bash
+   python app.py, tests/test_app.py
+   ```
+2. Run pytest_test_app.py to get the pytest_app.txt :
+   ```bash
+   python pytest_test_app.py
+   gives pytest_app.txt having pass results which is saved in outputs.
+   ```
+Sub_part E5:
+1. set up the priority queue:
+   ```bash
+   python part_e_queue.py
+   gives priority_queue.csv and queue_evaluation.json which is saved in outputs.
    ```
 ## Written Responses and README answers of PART A to E
 
