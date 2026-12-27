@@ -136,6 +136,12 @@ Sub_part E5:
    python part_e_queue.py
    gives priority_queue.csv and queue_evaluation.json which is saved in outputs.
    ```
+All in one:
+1. single code combined for all the parts that would give every required json and csv outputs, python files and answers:
+   ```bash
+   python masai_capstone_project.py
+   gives all the required python files, json and csv outputs..
+   ```
 ## Written Responses and README answers of PART A to E
 
 ### A-1.
