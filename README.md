@@ -407,6 +407,20 @@ As verified by our empirical ablation study in `outputs/prompt_ablation.csv`:
 - **Hallucination Rate:** Adding our structured 6-rules system prompt reduced the number of hallucinations on our 40-question test set from **16 to 0**.
 - **Injection Vulnerability:** The 6-rules prompt successfully reduced the number of prompt injections obeyed from **4 to 0** on our targeted injection tests.
 
+### E-4. Priority Queue Design Trade-off Analysis
+
+* **Gains of the Risk-Aware Queue:**
+  - **Concentrated High-Risk Cohort:** The Risk-Aware queue identifies and prioritizes subscribers with a massive **60.87% actual churn rate** within its top 25 records.
+  - **Substantial Lift:** Compared to our overall baseline churn rate of **13.86%**, this represents a targeting efficiency lift of **4.39x** (a 439% increase in targeting accuracy).
+  - **Contrast with Urgency-Only:** In comparison, routing solely by raw ticket urgency yields a top-25 cohort with a mere **12.0% actual churn rate** (which is actually *below* the baseline average), meaning urgent ticket volume alone is a noisy indicator of customer attrition.
+* **Who It Displaces:**
+  - The risk-aware sort pushes down **17 Low-risk subscribers** who would have occupied valuable, high-touch positions under the urgency-only sort.
+  - Although these 17 subscribers filed 'Urgent' tickets (primarily related to technical router problems), their structural churn probability is under 15% (Low risk band), indicating they are loyal customers who are highly unlikely to leave the brand despite their temporary technical frustration.
+* **Business Conditions to Ship Urgency-Only Queue Instead:**
+  - **Extreme SLA/Legal Penalty Environments:** If our service contract (SLA) enforces severe regulatory or financial penalties for delayed response times (regardless of who the customer is), we must prioritize raw submission speed to minimize liability.
+  - **Broadband Infrastructure Outage Outbreaks:** During major network outages, resolving physical failures in pure geographic order is far more efficient for field engineers than driving scattered routes based on individual customer churn scores.
+  - **Resource-Constrained Edge Deployments:** In environments where real-time database lookups and ML inference scoring pipelines are down or too slow, the robust, zero-dependency urgency-only queue serves as an excellent operational fallback.
+
 
 ### Part E5: Decision Support and Trade-Off Ledger
 
@@ -442,18 +456,3 @@ Instead of resolving tickets purely in first-come order, the **Risk-Aware Priori
 1. **False Alarms:** The class-imbalance correction has a 63% false-positive rate. Agents will spend time and INR 500 save-offers on loyal subscribers who had no intention of leaving.
 2. **Semantic RAG Blind Spot:** The keyword-based retrieval engine is blind to synonyms. If customers use unmapped vocabulary, the RAG tool will refuse to serve them, forcing manual lookups.
 3. **Feedback Loop Overfitting:** The model associates high ticket volume with churn. If our team resolves these tickets instantly, future ticket volumes will decline, which could cause the model to miss high-risk subscribers unless periodically retrained.
-
-
-### E-4. Priority Queue Design Trade-off Analysis
-
-* **Gains of the Risk-Aware Queue:**
-  - **Concentrated High-Risk Cohort:** The Risk-Aware queue identifies and prioritizes subscribers with a massive **60.87% actual churn rate** within its top 25 records.
-  - **Substantial Lift:** Compared to our overall baseline churn rate of **13.86%**, this represents a targeting efficiency lift of **4.39x** (a 439% increase in targeting accuracy).
-  - **Contrast with Urgency-Only:** In comparison, routing solely by raw ticket urgency yields a top-25 cohort with a mere **12.0% actual churn rate** (which is actually *below* the baseline average), meaning urgent ticket volume alone is a noisy indicator of customer attrition.
-* **Who It Displaces:**
-  - The risk-aware sort pushes down **17 Low-risk subscribers** who would have occupied valuable, high-touch positions under the urgency-only sort.
-  - Although these 17 subscribers filed 'Urgent' tickets (primarily related to technical router problems), their structural churn probability is under 15% (Low risk band), indicating they are loyal customers who are highly unlikely to leave the brand despite their temporary technical frustration.
-* **Business Conditions to Ship Urgency-Only Queue Instead:**
-  - **Extreme SLA/Legal Penalty Environments:** If our service contract (SLA) enforces severe regulatory or financial penalties for delayed response times (regardless of who the customer is), we must prioritize raw submission speed to minimize liability.
-  - **Broadband Infrastructure Outage Outbreaks:** During major network outages, resolving physical failures in pure geographic order is far more efficient for field engineers than driving scattered routes based on individual customer churn scores.
-  - **Resource-Constrained Edge Deployments:** In environments where real-time database lookups and ML inference scoring pipelines are down or too slow, the robust, zero-dependency urgency-only queue serves as an excellent operational fallback.
