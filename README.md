@@ -95,6 +95,7 @@ Part D:
    threshold_table.csv, chosen_threshold.json, lr_coefficients.csv, churn_scores.csv, churn_scores_summary.json which is saved in outputs.
    ```
 Part E:
+Sub_part E1:
 1. Start with contract and mock_llm file - Run contract.py and mock_llm.py :
    ```bash
    python contract.py
@@ -105,6 +106,12 @@ Part E:
    python part_e_extract.py
    gives ticket_extractions.json which is saved in data/clean folder and extraction_report.json, extraction_rejected_cases.json,
    prompt_cleaning.json, extraction_tradeoff.csv, extraction_results.csv and extraction_quality.json which is saved in outputs.
+   ```
+Sub_part E2:
+1. Run rag.py :
+   ```bash
+   python rag.py
+   
    ```
 ## Written Responses and README answers of PART A to E
 
