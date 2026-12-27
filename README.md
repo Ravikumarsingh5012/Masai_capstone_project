@@ -111,8 +111,8 @@ Sub_part E2:
 1. Run rag.py :
    ```bash
    python rag.py
-  gives rag_eval_artice.csv, rag_eval_window.csv, kb_chunks_article.csv, kb_chunks_window.csv, rag_summary.csv, rag_answers_scored.csv,
-  rag_scoring_summary.json, retrieval_eval.csv, rag_choice.json and prompt_ablation.csv which is saved in outputs.
+   gives rag_eval_artice.csv, rag_eval_window.csv, kb_chunks_article.csv, kb_chunks_window.csv, rag_summary.csv, rag_answers_scored.csv,
+   rag_scoring_summary.json, retrieval_eval.csv, rag_choice.json and prompt_ablation.csv which is saved in outputs.
    ```
 Sub_part E3:
 1. Run guards.py :
